@@ -1,0 +1,7 @@
+#Introdução
+
+Documentação de projeto acadêmico de um servidor com S.O Windows Server 2016, descrevendo todas as etapas de implementação dos serviços e recursos solicitados nos requisitos do projeto, propostos pelo professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph), submetido à disciplina de Rede de Computadores II, do curso de Bacharelado em Ciência da Computação, do Instituto Federal do Maranhão (IFMA) - Campus Imperatriz.
+
+#Especificações da Máquina
+
+![image](https://github.com/Romaildo-sn/SERVIDOR_WINDOWS_REDESII/assets/173056802/fe058215-1ce8-4fae-adbc-b1da30844cd5)
